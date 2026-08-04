@@ -1036,7 +1036,11 @@ function WhatHappensNextV2() {
                   </li>
                 ))}
               </ul>
-              <div style={{ marginTop: 28 }}>
+              <div style={{ marginTop: 24, paddingTop: 20, borderTop: '1px solid rgba(27,23,20,0.12)', display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+                <span style={{ fontSize: 14, color: V2.ink, opacity: 0.65 }}>Membership</span>
+                <span style={{ fontFamily: 'DM Sans, sans-serif', fontWeight: 700, fontSize: 18, color: V2.ink }}>$29<span style={{ fontSize: 14, fontWeight: 500, opacity: 0.65 }}>/month</span></span>
+              </div>
+              <div style={{ marginTop: 20 }}>
                 <a href={WAITLIST_HREF} target="_blank" rel="noopener" className="v2-btn-primary" style={{ display: 'block', padding: '16px 24px', borderRadius: 999, background: V2.ink, color: V2.paper, fontSize: 15, fontWeight: 600, textAlign: 'center' }}>
                   Join the Waitlist
                 </a>
